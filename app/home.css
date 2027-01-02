@@ -1,0 +1,6 @@
+/* The little the home page needs before its own stylesheet (components/sentinel.module.css). */
+*{box-sizing:border-box}
+html,body{background:#fff}
+body{margin:0;font:17px/1.6 var(--f-body),system-ui,sans-serif}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;padding:0;text-align:left}
+h1,h2,h3{line-height:1.2;margin:0}
